@@ -1,13 +1,11 @@
-## 📌 Project Title
+## 📌 SWEETSENSE OR VIBESHOT
 
-> _Write the name of your project here._  
-> _Example: “Smart Composting System”_
 
----
-
-## ❓ Problem Statement
-
-> _Briefly describe the problem you're solving and why it matters._  
-> _Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”_
 
 ---
+
+🧩 Background:
+In tennis, consistently hitting the ball on the racket's sweet spot is crucial for optimal power, control, and reducing strain on the player's arm. However, players—especially beginners—often struggle to know whether their shots are well-timed or off-center. Traditional coaching methods rely heavily on visual observation and subjective feedback, which may not provide immediate or precise information about shot quality.
+
+❗ The Problem:
+There is no simple, low-cost system that provides real-time feedback on whether a tennis ball hits the sweet spot of a racket based on vibration intensity. This lack of feedback makes it difficult for players to improve their consistency and avoid arm injuries caused by frequent off-center hits.
