@@ -9,7 +9,7 @@ Determine whether the hit was near the sweet spot (low vibration) or off-center 
 
 Display real-time feedback via serial monitor (or other interface).
 
-Be low-cost, portable, and easy to install on any racket.IT IS AN ATTACHMENT MADE USING A 3D PRINTER WHICH CAN BE ONBOARDED ONTO THE RACKET.
+Be low-cost, portable, and easy to install on any racket.IT IS AN ATTACHMENT MADE USING A 3D PRINTER WHICH CAN BE ONBOARDED ONTO THE RACKET. ALSO WHEN YOU HIT THE SWEET SPOT THE VIBRATION WOULD BE LESS THAN WHEN YOU HIT IT AT ANY OTHER PLACE ON THE RACKET DUE TO THE IMBALANCE CREATED , HENCE YOU HAVE BETTER SOUND QUALITY,PRECISE,OPTIMAL SERVES WITH ACCURACY AND THE GREATEST EFFICIENCY.YOU ARE NO LONGER INJURY PRONE TOO.
 
 🔍 Scope of the Project:
 Use 1 or 2 piezo sensors (disc) to capture vibration data.
