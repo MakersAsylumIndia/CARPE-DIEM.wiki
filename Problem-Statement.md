@@ -1,4 +1,4 @@
-## 📌 SWEETSENSE OR VIBESHOT
+## 📌  VIBESHOT
 
 
 
